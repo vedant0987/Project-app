@@ -1,0 +1,13 @@
+<div class="booknow-bg">
+  <section>
+    <h2 class="section-title">Book Your Flight</h2>
+    <form (ngSubmit)="submitBooking()">
+      <input type="text" [(ngModel)]="bookingData.name" name="name" placeholder="Full Name" required />
+      <input type="email" [(ngModel)]="bookingData.email" name="email" placeholder="Email Address" required />
+      <input type="text" [(ngModel)]="bookingData.origin" name="origin" placeholder="From (City)" required />
+      <input type="text" [(ngModel)]="bookingData.destination" name="destination" placeholder="To (City)" required />
+      <input type="date" [(ngModel)]="bookingData.travelDate" name="travelDate" required />
+      <button type="submit">Confirm Booking</button>
+    </form>
+  </section>
+</div>

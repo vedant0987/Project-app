@@ -1,0 +1,350 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+  line-height: 1.6;
+  color: #333;
+  scroll-behavior: smooth;
+  background: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 15px 50px;
+}
+
+nav h2 {
+  color: white;
+  font-size: 24px;
+}
+
+nav div a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+nav div a:hover {
+  color: #ff5a3c;
+}
+
+nav div .login-btn {
+  background: #ff5a3c;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav div .login-btn:hover {
+  background: #e14d32;
+  color: #fff;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/hero.jpg') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  animation: fadeIn 2s ease-in-out;
+  padding: 0 10px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+}
+
+.hero p {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.hero button {
+  padding: 15px 35px;
+  font-size: 20px;
+  border: none;
+  background: linear-gradient(45deg,#ff6347,#ff4500);
+  color: white;
+  cursor: pointer;
+  border-radius: 50px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.hero button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Sections */
+section {
+  padding: 80px 10%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 36px;
+  color: #333;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  width: 80px;
+  height: 3px;
+  background: #ff6347;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+/* About Section */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.about img {
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+   content: url('assets/background.jpg');
+}
+
+.about img:hover {
+  transform: scale(1.05);
+}
+
+.about div {
+  max-width: 500px;
+}
+
+/* Popular Routes Section */
+.popular-routes .routes-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.route-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  flex: 1 1 calc(25% - 20px);
+  max-width: calc(25% - 20px);
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Set background images via CSS */
+.route-card:nth-child(1) {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/madrid.jpeg') center/cover no-repeat;
+}
+.route-card:nth-child(2) {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/oslo.jpg') center/cover no-repeat;
+}
+.route-card:nth-child(3) {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/doha.jpg') center/cover no-repeat;
+}
+.route-card:nth-child(4) {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/newyork.jpg') center/cover no-repeat;
+}
+
+.route-card h3, .route-card p {
+  position: relative;
+  z-index: 2;
+  margin: 0 0 10px 0;
+  padding: 10px 0;
+}
+
+.route-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* Info Section */
+/* Info Section Wrapper */
+.info-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #f8f9fa;
+  padding: 50px 10%;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Each Info Card */
+.info-card {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 20px 15px 20px 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  flex: 1 1 250px;
+  position: relative;
+  padding-top: 100px; /* space for image */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover Effect */
+.info-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Images via CSS */
+.info-card::before {
+  content: "";
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 60px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Specific images for each card */
+.info-card.best-price::before {
+  background-image: url('assets/best-price-icon.png');
+}
+
+.info-card.refund::before {
+  background-image: url('assets/refund-icon.png');
+}
+
+.info-card.covid::before {
+  background-image: url('assets/covid-icon.png');
+}
+
+/* Heading */
+.info-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Paragraph */
+.info-card p {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 30px 10%;
+  margin-top: auto;
+}
+
+footer a {
+  color: #ff6347;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+footer a:hover {
+  transform: scale(1.1);
+  color: #ff4500;
+  text-decoration: underline;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0;}
+  to { opacity: 1;}
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about, .flights, .popular-routes .routes-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  nav h2 {
+    margin-bottom: 10px;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .hero button {
+    font-size: 18px;
+    padding: 12px 28px;
+  }
+}
+
+@media (max-width: 500px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+  .hero p {
+    font-size: 16px;
+  }
+  .section-title {
+    font-size: 28px;
+  }
+  .route-card {
+    max-width: 90%;
+    flex: 1 1 100%;
+  }
+}

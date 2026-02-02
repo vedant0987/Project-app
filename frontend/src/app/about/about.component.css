@@ -1,0 +1,39 @@
+/* Wrapper for About page to center content */
+.about {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  padding: 50px 10%;
+  gap: 20px;
+  background-color: #f5f5f5;
+  flex-wrap: wrap;
+  min-height: calc(100vh - 100px); /* adjust based on footer height */
+}
+
+/* Text section */
+.about div {
+  flex: 1 1 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical center inside div */
+}
+
+/* Image section */
+.about img {
+  flex: 1 1 400px;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 15px;
+}
+
+/* Footer always at the bottom */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10%;
+  position: relative; /* for default flow */
+  bottom: 0;
+  width: 100%;
+  margin-top: auto;
+}

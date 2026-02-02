@@ -1,0 +1,45 @@
+<div class="container d-flex justify-content-center align-items-center min-vh-100">
+  <div class="card shadow-lg p-4 rounded-4 login-card">
+
+    <!-- Login Form -->
+    <form *ngIf="showLogin" #loginForm="ngForm" (ngSubmit)="loginSubmit(loginForm)">
+      <h2 class="text-center mb-4 fw-bold text-primary">Login to FlyAway</h2>
+      <div class="mb-3">
+        <input name="email" type="email" ngModel class="form-control form-control-lg" placeholder="Email" required>
+      </div>
+      <div class="mb-3">
+        <input name="password" type="password" ngModel class="form-control form-control-lg" placeholder="Password" required>
+      </div>
+      <button type="submit" class="btn btn-primary w-100 btn-lg">Login</button>
+     <p class="form-toggle text-center mt-3">
+  Don’t have an account? 
+  <button type="button" (click)="toggleForm()" class="btn btn-link text-danger fw-bold p-0 m-0">Sign Up</button>
+</p>
+
+    </form>
+
+    <!-- Signup Form -->
+    <form *ngIf="!showLogin" #signupForm="ngForm" (ngSubmit)="signupSubmit(signupForm)">
+      <h2 class="text-center mb-4 fw-bold text-success">Create an Account</h2>
+      <div class="mb-3">
+        <input name="fullname" type="text" ngModel class="form-control form-control-lg" placeholder="Full Name" required>
+      </div>
+      <div class="mb-3">
+        <input name="email" type="email" ngModel class="form-control form-control-lg" placeholder="Email" required>
+      </div>
+      <div class="mb-3">
+        <input name="password" type="password" ngModel class="form-control form-control-lg" placeholder="Password" required>
+      </div>
+      <div class="mb-3">
+        <input name="confirmPassword" type="password" ngModel class="form-control form-control-lg" placeholder="Confirm Password" required>
+      </div>
+      <button type="submit" class="btn btn-success w-100 btn-lg">Sign Up</button>
+     <p class="form-toggle text-center mt-3">
+  Already have an account? 
+  <button type="button" (click)="toggleForm()" class="btn btn-link text-primary fw-bold p-0 m-0">Login</button>
+</p>
+
+    </form>
+
+  </div>
+</div>
